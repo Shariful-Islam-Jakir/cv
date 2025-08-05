@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Rayhan - CV</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+    .container {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .sidebar {
+      width: 30%;
+      background-color: #2196f3;
+      color: white;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .sidebar img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .sidebar h2 {
+      margin: 15px 0 5px;
+    }
+    .sidebar p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .contact, .skills {
+      margin-top: 20px;
+    }
+    .contact p, .skills p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    .bar {
+      background-color: white;
+      height: 5px;
+      margin-bottom: 10px;
+      border-radius: 3px;
+    }
+    .bar-fill {
+      height: 100%;
+      background-color: #0d47a1;
+      border-radius: 3px;
+    }
+
+    .main {
+      width: 70%;
+      padding: 20px;
+      background-color: white;
+      box-sizing: border-box;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .section h3 {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+    .job, .education-item {
+      margin: 15px 0;
+    }
+    .job h4, .education-item h4 {
+      margin: 0;
+      font-size: 16px;
+    }
+    .job small, .education-item small {
+      color: #666;
+    }
+    .interests i {
+      font-size: 24px;
+      margin-right: 15px;
+      color: #2196f3;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      .sidebar, .main {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <img src="https://via.placeholder.com/300x200" alt="Profile">
+      <h2>Al Rayhan</h2>
+      <p>UI & UX Expert</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer bibendum ligula ac.</p>
+
+      <div class="contact">
+        <h3>Contact</h3>
+        <p>📞 (111)-333-4444</p>
+        <p>📞 (121)-323-9494</p>
+        <p>📧 mail@alrayhan.com</p>
+        <p>🌐 24 Golden Tower, Sylhet</p>
+      </div>
+
+      <div class="skills">
+        <h3>Skills</h3>
+        <p>Adobe Photoshop</p>
+        <div class="bar"><div class="bar-fill" style="width:90%"></div></div>
+        <p>HTML</p>
+        <div class="bar"><div class="bar-fill" style="width:95%"></div></div>
+        <p>CSS</p>
+        <div class="bar"><div class="bar-fill" style="width:90%"></div></div>
+        <p>JavaScript</p>
+        <div class="bar"><div class="bar-fill" style="width:85%"></div></div>
+        <p>PHP</p>
+        <div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+        <p>JAVA</p>
+        <div class="bar"><div class="bar-fill" style="width:60%"></div></div>
+        <p>SQL</p>
+        <div class="bar"><div class="bar-fill" style="width:75%"></div></div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <div class="section">
+        <h3>Work Experience</h3>
+        <div class="job">
+          <h4>UI/UX Designer @Academy</h4>
+          <small>JAN 2013 - DEC 2016</small>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="job">
+          <h4>Creative Director @DeviseWeb</h4>
+          <small>JAN 2016 - 2020</small>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="job">
+          <h4>Graphics Designer @Creative World</h4>
+          <small>JAN 2011 - DEC 2013</small>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Education</h3>
+        <div class="education-item">
+          <h4>Art & Multimedia @Oxford University</h4>
+          <small>JAN 2011 - DEC 2013</small>
+        </div>
+        <div class="education-item">
+          <h4>Post Graduation @Lorem</h4>
+          <small>JAN 2013 - DEC 2015</small>
+        </div>
+        <div class="education-item">
+          <h4>TTMP Degree @Creative School</h4>
+          <small>JAN 2015 - 2018</small>
+        </div>
+      </div>
+
+      <div class="section interests">
+        <h3>Interests</h3>
+        <i>📷</i>
+        <i>🎧</i>
+        <i>✈️</i>
+        <i>☕</i>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
